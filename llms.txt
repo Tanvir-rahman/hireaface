@@ -1,0 +1,35 @@
+# Hire a Face
+
+> Hire a Face (hireaface.com) is an AI face licensing marketplace in development. Brands, agencies and studios ask to use a real model's face in AI-made ads, film and games. The model approves or declines each job, is credited, and is paid for each approved use.
+
+Status on 2026-12-26: not open yet. The company is looking for a co-founder, model agencies, brands, AI tool makers and investors. Contact: support@appmotives.com. The people pictured on the site are AI-generated examples, not signed models. No rates have been published.
+
+## Pages
+
+- [Home](https://hireaface.com/): what Hire a Face is, how it works, and common questions
+- [AI face licensing guide](https://hireaface.com/ai-face-licensing/): what a face licence should say, and the New York and EU rules in 2026
+- [License your face to AI](https://hireaface.com/license-your-face/): how it works for models, contract terms to check, and risks
+
+## Questions
+
+### What is Hire a Face?
+Hire a Face is an AI face licensing marketplace, now in development. Brands, agencies and studios will be able to ask to use a real model’s face in AI-made ads, film and games. The model approves or declines each job, is credited and is paid.
+
+### What is AI face licensing?
+AI face licensing is a person giving written permission for their likeness to be used in AI-generated content, for an agreed purpose, place, time and fee. Read the full guide.
+
+### Can I use someone’s photo in AI content without asking?
+Often not safely. Many places protect a person’s likeness, especially in advertising, and a photo licence alone usually doesn’t cover making an AI version of the person. Get clear written consent that names the AI use.
+
+### How will models be paid?
+The model sets the terms and is paid for each use they approve. We haven’t published rates, because the marketplace isn’t open yet.
+
+### Can a model refuse certain uses?
+Yes. Models will be able to rule out whole subjects, such as alcohol or politics, and decline any single request.
+
+### Is Hire a Face open yet?
+Not yet. We’re building it and looking for a co-founder, model agencies, brands and investors. Write to support@appmotives.com.
+
+### Are the people on this site real?
+No. The people shown here are AI-generated examples. They stand in until signed models join.
+

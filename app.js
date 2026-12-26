@@ -101,8 +101,8 @@ function scenes() {
   const vh = innerHeight, under = el => { const r = el.getBoundingClientRect(); return r.top < 40 && r.bottom > 40; };
   const s = say.getBoundingClientRect(), sp = calm ? 1 : clamp((vh * .82 - s.top) / (s.height + vh * .32));
   words.forEach((w, i) => w.style.setProperty('--o', clamp(sp * (words.length + 5) - i, .16, 1)));
-  nav.classList.toggle('dark', under($('.say')) || (cast.classList.contains('light') && under(cast)));
-  nav.style.background = under($('.say')) ? 'var(--grey)' : under($('.partner')) ? 'var(--red)' : '';
+  nav.classList.toggle('dark', under($('.say')) || under($('.faq')) || (cast.classList.contains('light') && under(cast)));
+  nav.style.background = under($('.say')) || under($('.faq')) ? 'var(--grey)' : under($('.partner')) ? 'var(--red)' : '';
   const h = how.getBoundingClientRect();
   let p = clamp(-h.top / (h.height - vh));
   const step = Math.min(3, Math.floor(p / .25));

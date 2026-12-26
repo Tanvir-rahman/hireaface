@@ -3,20 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hire a Face | License real faces for AI content</title>
-<meta name="description" content="Hire a Face is a marketplace for licensing real models' faces for AI ads, film and games. Models approve each use, get credited and get paid. Looking for a co-founder.">
+<title>AI Face Licensing: Real Models for AI Content | Hire a Face</title>
+<meta name="description" content="Hire a Face is an AI face licensing marketplace in development. License real models’ faces for AI ads, film and games, with consent, credit and payment.">
 <link rel="canonical" href="https://hireaface.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hireaface.com/">
 <meta property="og:title" content="One face. Any world.">
 <meta property="og:description" content="License real models' faces for AI ads, film and games. They approve it, get credited and get paid. Looking for a co-founder.">
+<meta property="og:site_name" content="Hire a Face">
 <meta property="og:image" content="https://hireaface.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="One woman’s face, half studio portrait and half video game hero">
+<meta name="robots" content="max-image-preview:large">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#3d4242">
-<link rel="icon" href="favicon.png">
+<link rel="icon" href="favicon.png" sizes="144x144">
+<link rel="apple-touch-icon" href="favicon.png">
 <link rel="preload" href="mona.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="img/casting.webp" as="image">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://hireaface.com/#org", "name": "Hire a Face", "alternateName": ["HireAFace", "hireaface.com"], "url": "https://hireaface.com/", "logo": "https://hireaface.com/favicon.png", "image": "https://hireaface.com/og.jpg", "email": "support@appmotives.com", "description": "An AI face licensing marketplace in development. Brands and studios ask to use a real model's face in AI-made content; the model approves the job, is credited and is paid.", "knowsAbout": ["AI face licensing", "likeness rights", "digital replicas", "model releases for AI"], "contactPoint": {"@type": "ContactPoint", "contactType": "partnerships", "email": "support@appmotives.com"}}, {"@type": "WebSite", "@id": "https://hireaface.com/#site", "url": "https://hireaface.com/", "name": "Hire a Face", "alternateName": "HireAFace", "publisher": {"@id": "https://hireaface.com/#org"}, "inLanguage": "en"}, {"@type": "WebPage", "@id": "https://hireaface.com/#page", "url": "https://hireaface.com/", "name": "AI Face Licensing: Real Models for AI Content", "isPartOf": {"@id": "https://hireaface.com/#site"}, "about": {"@id": "https://hireaface.com/#org"}, "primaryImageOfPage": "https://hireaface.com/og.jpg", "dateModified": "2026-12-26"}, {"@type": "FAQPage", "@id": "https://hireaface.com/#faq", "mainEntity": [{"@type": "Question", "name": "What is Hire a Face?", "acceptedAnswer": {"@type": "Answer", "text": "Hire a Face is an AI face licensing marketplace, now in development. Brands, agencies and studios will be able to ask to use a real model’s face in AI-made ads, film and games. The model approves or declines each job, is credited and is paid."}}, {"@type": "Question", "name": "What is AI face licensing?", "acceptedAnswer": {"@type": "Answer", "text": "AI face licensing is a person giving written permission for their likeness to be used in AI-generated content, for an agreed purpose, place, time and fee. Read the full guide."}}, {"@type": "Question", "name": "Can I use someone’s photo in AI content without asking?", "acceptedAnswer": {"@type": "Answer", "text": "Often not safely. Many places protect a person’s likeness, especially in advertising, and a photo licence alone usually doesn’t cover making an AI version of the person. Get clear written consent that names the AI use."}}, {"@type": "Question", "name": "How will models be paid?", "acceptedAnswer": {"@type": "Answer", "text": "The model sets the terms and is paid for each use they approve. We haven’t published rates, because the marketplace isn’t open yet."}}, {"@type": "Question", "name": "Can a model refuse certain uses?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Models will be able to rule out whole subjects, such as alcohol or politics, and decline any single request."}}, {"@type": "Question", "name": "Is Hire a Face open yet?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. We’re building it and looking for a co-founder, model agencies, brands and investors. Write to support@appmotives.com."}}, {"@type": "Question", "name": "Are the people on this site real?", "acceptedAnswer": {"@type": "Answer", "text": "No. The people shown here are AI-generated examples. They stand in until signed models join."}}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -31,7 +38,7 @@
   <canvas id="gl" aria-hidden="true"></canvas>
   <h1><span><i>One face.</i></span> <span><i>Any world.</i></span></h1>
   <div class="hero-foot">
-    <p>License real models’ faces for AI ads, film and games. They approve the job, get the credit and get paid.</p>
+    <p>AI face licensing with consent. Use real models’ faces in ads, film and games. They approve the job, get the credit and get paid.</p>
     <div class="worlds" role="group" aria-label="See the same face in">
       <button type="button">Casting photo</button><button type="button">Perfume ad</button><button type="button">Video game</button><button type="button">Feature film</button>
       <button type="button" id="pause">Pause</button>
@@ -71,6 +78,18 @@
   <div class="frame" id="frame"></div>
 </section>
 
+<section class="faq" id="faq">
+<h2>Questions, answered</h2>
+<div><details><summary><h3>What is Hire a Face?</h3></summary><p>Hire a Face is an AI face licensing marketplace, now in development. Brands, agencies and studios will be able to ask to use a real model’s face in AI-made ads, film and games. The model approves or declines each job, is credited and is paid.</p></details>
+<details><summary><h3>What is AI face licensing?</h3></summary><p>AI face licensing is a person giving written permission for their likeness to be used in AI-generated content, for an agreed purpose, place, time and fee. <a href="/ai-face-licensing/">Read the full guide</a>.</p></details>
+<details><summary><h3>Can I use someone’s photo in AI content without asking?</h3></summary><p>Often not safely. Many places protect a person’s likeness, especially in advertising, and a photo licence alone usually doesn’t cover making an AI version of the person. Get clear written consent that names the AI use.</p></details>
+<details><summary><h3>How will models be paid?</h3></summary><p>The model sets the terms and is paid for each use they approve. We haven’t published rates, because the marketplace isn’t open yet.</p></details>
+<details><summary><h3>Can a model refuse certain uses?</h3></summary><p>Yes. Models will be able to rule out whole subjects, such as alcohol or politics, and decline any single request.</p></details>
+<details><summary><h3>Is Hire a Face open yet?</h3></summary><p>Not yet. We’re building it and looking for a co-founder, model agencies, brands and investors. Write to <a href="mailto:support@appmotives.com">support@appmotives.com</a>.</p></details>
+<details><summary><h3>Are the people on this site real?</h3></summary><p>No. The people shown here are AI-generated examples. They stand in until signed models join.</p></details>
+<p class="more"><a href="/ai-face-licensing/">Guide to AI face licensing</a><a href="/license-your-face/">How to license your own face to AI</a></p></div>
+</section>
+
 <section class="partner" id="partner">
   <div class="prints" id="prints" aria-hidden="true"></div>
   <div class="ask">
@@ -83,7 +102,7 @@
 </section>
 </main>
 
-<footer><p>© 2026 Hire a Face</p><p>The people shown here are AI-generated examples, not signed models.</p><a href="mailto:support@appmotives.com">support@appmotives.com</a></footer>
+<footer><p>© 2026 Hire a Face</p><p>The people shown here are AI-generated examples, not signed models.</p><p><a href="/ai-face-licensing/">AI face licensing guide</a></p><p><a href="/license-your-face/">License your face</a></p><a href="mailto:support@appmotives.com">support@appmotives.com</a></footer>
 <script src="app.js"></script>
 </body>
 </html>
