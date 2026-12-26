@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hire a Face | License real faces for AI content</title>
+<meta name="description" content="Hire a Face is a marketplace for licensing real models' faces for AI ads, film and games. Models approve each use, get credited and get paid. Looking for a co-founder.">
+<link rel="canonical" href="https://hireaface.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hireaface.com/">
+<meta property="og:title" content="One face. Any world.">
+<meta property="og:description" content="License real models' faces for AI ads, film and games. They approve it, get credited and get paid. Looking for a co-founder.">
+<meta property="og:image" content="https://hireaface.com/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#3d4242">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="mona.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/casting.webp" as="image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="brand" href="#top">Hire a Face</a>
+  <nav aria-label="Main"><a href="#how">How it works</a><a href="#models">Models</a><a class="pill" href="#partner">Looking for a co-founder</a></nav>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <img class="cover" id="still" src="img/casting.webp" alt="Studio portrait of a woman facing the camera. The same face reappears in a perfume ad, a video game and a feature film.">
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <h1><span><i>One face.</i></span> <span><i>Any world.</i></span></h1>
+  <div class="hero-foot">
+    <p>License real models’ faces for AI ads, film and games. They approve the job, get the credit and get paid.</p>
+    <div class="worlds" role="group" aria-label="See the same face in">
+      <button type="button">Casting photo</button><button type="button">Perfume ad</button><button type="button">Video game</button><button type="button">Feature film</button>
+      <button type="button" id="pause">Pause</button>
+    </div>
+  </div>
+</section>
+
+<section class="say"><p id="say">AI can invent a thousand faces. It can’t give you permission to use a real one. We’re building the place where brands and studios can ask, models can answer, and everyone gets what they agreed to.</p></section>
+
+<section class="how" id="how" aria-label="How it works">
+  <div class="pin">
+    <div class="strips" aria-hidden="true">
+      <div><img src="img/kofi.webp" alt=""></div><div><img src="img/orla.webp" alt=""></div><div class="star"><img src="img/casting.webp" alt=""></div><div><img src="img/ren.webp" alt=""></div><div><img src="img/ingrid.webp" alt=""></div><div><img src="img/farid.webp" alt=""></div>
+    </div>
+    <div class="slip" aria-hidden="true">
+      <p>Example request to Anika</p>
+      <dl><dt>Job</dt><dd>AI perfume film</dd><dt>Where</dt><dd>Social and billboards</dd><dt>How long</dt><dd>Three months</dd></dl>
+      <b>Approved by Anika</b>
+    </div>
+    <div class="trio" aria-hidden="true"><div><img src="img/perfume.webp" alt=""></div><div><img src="img/game.webp" alt=""></div><div><img src="img/film.webp" alt=""></div></div>
+    <div class="credits" aria-hidden="true"><p>Starring<b>Anika</b></p><p>Face licensed through<b>Hire a Face</b></p><p>Approved by<b>Anika</b></p><p>Paid to<b>Anika</b></p></div>
+    <ol>
+      <li><h2>Choose the face</h2><p>Browse models who have agreed to work with AI.</p></li>
+      <li><h2>Get a real yes</h2><p>Say what you’re making and where it will run. The model decides.</p></li>
+      <li><h2>Make the work</h2><p>Use the licensed photos in the AI tools your team already has.</p></li>
+      <li><h2>Credit and pay</h2><p>The model’s name goes on the work, and they’re paid for each use they approve.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="cast" id="models">
+  <div class="cast-text">
+    <h2>The model sets the terms</h2>
+    <p>Every face comes with its own yes and no. Choose a name to see an example.</p>
+    <div id="names"></div>
+  </div>
+  <div class="frame" id="frame"></div>
+</section>
+
+<section class="partner" id="partner">
+  <div class="prints" id="prints" aria-hidden="true"></div>
+  <div class="ask">
+    <h2>Looking for a co-founder</h2>
+    <p>Hire a Face is in development. We want a co-founder to build it with, and we’d like to hear from agencies, brands and investors too. Tell us who you are and we’ll start the email for you.</p>
+    <fieldset><legend>I’m a</legend><div id="who"></div></fieldset>
+    <a class="mail" id="mail" href="mailto:support@appmotives.com?subject=Hire%20a%20Face%20co-founder">support@appmotives.com</a>
+    <button class="copy" id="copy" type="button">Copy email address</button>
+  </div>
+</section>
+</main>
+
+<footer><p>© 2026 Hire a Face</p><p>The people shown here are AI-generated examples, not signed models.</p><a href="mailto:support@appmotives.com">support@appmotives.com</a></footer>
+<script src="app.js"></script>
+</body>
+</html>
